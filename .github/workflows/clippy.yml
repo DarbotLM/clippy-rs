@@ -42,7 +42,7 @@ jobs:
         with:
           target: x86_64-pc-windows-msvc
       - name: Install LLVM and Clang
-        uses: KyleMayes/install-llvm-action@v2
+        uses: KyleMayes/install-llvm-action@ebc0426251bc40c7cd31162802432c68818ab8f0 # v2
         with:
           version: "18"
       - name: Set LIBCLANG_PATH
